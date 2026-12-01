@@ -103,6 +103,9 @@ DEFAULT_MODE: str = MODE_RUN
 
 MAP_JANUS: str = '雅努斯幻境'
 MAP_OUTSKIRTS: str = '城郊幻境'
+#: 3.4 新地图，目前只登记了分层底图，供编辑器和定位工具使用。尚未实机验证，所以不在
+#: ``MAPS`` 里：设置页不能选，配置校验也不接受。
+MAP_BLACKWATER: str = '黑水基地'
 MAPS: tuple[str, ...] = (MAP_JANUS, MAP_OUTSKIRTS)
 #: 开房卡模式固定的难度。
 KEYCARD_DIFFICULTY: str = DIFFICULTY_HAZARD

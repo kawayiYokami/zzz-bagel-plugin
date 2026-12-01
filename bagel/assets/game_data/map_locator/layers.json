@@ -207,6 +207,87 @@
         1006,
         165
       ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "能源层1",
+      "image": "layers/blackwater/energy_1.png",
+      "origin": [
+        244,
+        54
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "能源层2",
+      "image": "layers/blackwater/energy_2.png",
+      "origin": [
+        291,
+        339
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "能源层3",
+      "image": "layers/blackwater/energy_3.png",
+      "origin": [
+        289,
+        144
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "能源层4",
+      "image": "layers/blackwater/energy_4.png",
+      "origin": [
+        289,
+        144
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "实验层1",
+      "image": "layers/blackwater/lab_1.png",
+      "origin": [
+        165,
+        232
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "实验层2",
+      "image": "layers/blackwater/lab_2.png",
+      "origin": [
+        0,
+        277
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "实验层3",
+      "image": "layers/blackwater/lab_3.png",
+      "origin": [
+        436,
+        0
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "阿塔庄园1",
+      "image": "layers/blackwater/manor_1.png",
+      "origin": [
+        401,
+        153
+      ]
+    },
+    {
+      "map_id": "黑水基地",
+      "name": "阿塔庄园2",
+      "image": "layers/blackwater/manor_2.png",
+      "origin": [
+        390,
+        131
+      ]
     }
   ]
 }
